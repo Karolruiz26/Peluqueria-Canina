@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)http://localhost/peluqueria/views/ver_lista.php -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Agenda de Turnos | Peluquería Canina</title>
+    <link href="./Agenda de Turnos _ Peluquería Canina_files/css2" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background: #eef2f7; padding: 40px; }
+        .container { max-width: 1100px; margin: auto; background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+        h2 { margin: 0; color: #2d3436; }
+        
+        table { width: 100%; border-collapse: collapse; }
+        th { text-align: left; padding: 15px; background: #f8fbff; color: #0984e3; font-size: 13px; text-transform: uppercase; }
+        td { padding: 15px; border-bottom: 1px solid #f1f3f5; color: #636e72; font-size: 14px; }
+        
+        .badge-turno { background: #dfe6e9; padding: 5px 10px; border-radius: 8px; font-weight: 600; color: #2d3436; }
+        .btn { padding: 10px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 13px; transition: 0.3s; }
+        .btn-add { background: #00b894; color: white; }
+        .btn-edit { color: #0984e3; margin-right: 10px; }
+        .btn-del { color: #d63031; }
+        tr:hover { background: #fcfdfe; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h2>📅 Agenda de Turnos</h2>
+        <a href="http://localhost/peluqueria/views/index.php" class="btn btn-add">+ Nuevo Turno</a>
+    </header>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Mascota</th>
+                <th>Dueño / Teléfono</th>
+                <th>Fecha</th>
+                <th>Hora</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+                        <tr>
+                <td><strong>Bold</strong><br><small>Dalmata</small></td>
+                <td>Gabriel<br><small></small></td>
+                <td></td>
+                <td><span class="badge-turno"></span></td>
+                <td>
+                    <a href="http://localhost/peluqueria/views/editar.php?id=2" class="btn-edit">Editar</a>
+                    <a href="http://localhost/peluqueria/controllers/MascotaController.php?accion=eliminar&amp;id=2" class="btn-del" onclick="return confirm(&#39;¿Eliminar turno?&#39;)">Eliminar</a>
+                </td>
+            </tr>
+                        <tr>
+                <td><strong>Max</strong><br><small>Pastor Aleman</small></td>
+                <td>Daniel<br><small></small></td>
+                <td></td>
+                <td><span class="badge-turno"></span></td>
+                <td>
+                    <a href="http://localhost/peluqueria/views/editar.php?id=3" class="btn-edit">Editar</a>
+                    <a href="http://localhost/peluqueria/controllers/MascotaController.php?accion=eliminar&amp;id=3" class="btn-del" onclick="return confirm(&#39;¿Eliminar turno?&#39;)">Eliminar</a>
+                </td>
+            </tr>
+                        <tr>
+                <td><strong>Magnus</strong><br><small>Pug</small></td>
+                <td>Camilo<br><small>3223420271</small></td>
+                <td>2026-04-22</td>
+                <td><span class="badge-turno">10:00:00</span></td>
+                <td>
+                    <a href="http://localhost/peluqueria/views/editar.php?id=4" class="btn-edit">Editar</a>
+                    <a href="http://localhost/peluqueria/controllers/MascotaController.php?accion=eliminar&amp;id=4" class="btn-del" onclick="return confirm(&#39;¿Eliminar turno?&#39;)">Eliminar</a>
+                </td>
+            </tr>
+                        <tr>
+                <td><strong>Max</strong><br><small>Pitbull</small></td>
+                <td>Karol<br><small>3243438182</small></td>
+                <td>2026-04-26</td>
+                <td><span class="badge-turno">07:00:00</span></td>
+                <td>
+                    <a href="http://localhost/peluqueria/views/editar.php?id=5" class="btn-edit">Editar</a>
+                    <a href="http://localhost/peluqueria/controllers/MascotaController.php?accion=eliminar&amp;id=5" class="btn-del" onclick="return confirm(&#39;¿Eliminar turno?&#39;)">Eliminar</a>
+                </td>
+            </tr>
+                        <tr>
+                <td><strong>Koda</strong><br><small>Shih tzu</small></td>
+                <td>Carlos<br><small>3145678291</small></td>
+                <td>2026-04-29</td>
+                <td><span class="badge-turno">17:30:00</span></td>
+                <td>
+                    <a href="http://localhost/peluqueria/views/editar.php?id=1" class="btn-edit">Editar</a>
+                    <a href="http://localhost/peluqueria/controllers/MascotaController.php?accion=eliminar&amp;id=1" class="btn-del" onclick="return confirm(&#39;¿Eliminar turno?&#39;)">Eliminar</a>
+                </td>
+            </tr>
+                    </tbody>
+    </table>
+</div>
+
+
+<div id="monitoring-ui"></div></body></html>

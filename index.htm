@@ -1,0 +1,2865 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,notranslate">
+  <meta name="google" content="notranslate">
+  <style id="cfs-style">html{display: none;}</style>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="./themes/pmahomme/jquery/jquery-ui.css">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/lib/codemirror.css?v=5.2.1">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/addon/hint/show-hint.css?v=5.2.1">
+  <link rel="stylesheet" type="text/css" href="js/vendor/codemirror/addon/lint/lint.css?v=5.2.1">
+  <link rel="stylesheet" type="text/css" href="./themes/pmahomme/css/theme.css?v=5.2.1">
+  <title>localhost / 127.0.0.1 / peluqueria_caanina / mascotas | phpMyAdmin 5.2.1</title>
+    <script data-cfasync="false" type="text/javascript" src="js/vendor/jquery/jquery.min.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/jquery/jquery-migrate.min.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/sprintf.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/ajax.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/keyhandler.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/jquery/jquery-ui.min.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/name-conflict-fixes.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/bootstrap/bootstrap.bundle.min.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/js.cookie.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/jquery/jquery.validate.min.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/jquery/jquery-ui-timepicker-addon.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/jquery/jquery.debounce-1.0.6.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/menu_resizer.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/cross_framing_protection.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/messages.php?l=es&v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/config.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/doclinks.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/functions.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/navigation.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/indexes.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/common.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/page_settings.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/jquery/jquery.uitablefilter.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/table/change.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/gis_data_editor.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/multi_column_sort.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/makegrid.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/sql.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/codemirror/lib/codemirror.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/codemirror/mode/sql/sql.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/codemirror/addon/runmode/runmode.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/codemirror/addon/hint/show-hint.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/codemirror/addon/hint/sql-hint.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/codemirror/addon/lint/lint.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/codemirror/addon/lint/sql-lint.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/vendor/tracekit.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/error_report.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/drag_drop_import.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/shortcuts_handler.js?v=5.2.1"></script>
+  <script data-cfasync="false" type="text/javascript" src="js/dist/console.js?v=5.2.1"></script>
+
+<script data-cfasync="false" type="text/javascript">
+// <![CDATA[
+CommonParams.setAll({common_query:"",opendb_url:"index.php?route=/database/structure",lang:"es",server:"1",table:"mascotas",db:"peluqueria_caanina",token:"7362577168403a6b2a5574574950594e",text_dir:"ltr",LimitChars:"50",pftext:"P",confirm:true,LoginCookieValidity:"1440",session_gc_maxlifetime:"1440",logged_in:true,is_https:false,rootPath:"/phpmyadmin/",arg_separator:"&",version:"5.2.1",auth_type:"config",user:"root"});
+var firstDayOfCalendar = '0';
+var themeImagePath = '.\/themes\/pmahomme\/img\/';
+var mysqlDocTemplate = '.\/url.php\u003Furl\u003Dhttps\u00253A\u00252F\u00252Fdev.mysql.com\u00252Fdoc\u00252Frefman\u00252F8.0\u00252Fen\u00252F\u002525s.html';
+var maxInputVars = 1000;
+
+if ($.datepicker) {
+  $.datepicker.regional[''].closeText = 'Terminado';
+  $.datepicker.regional[''].prevText = 'Anterior';
+  $.datepicker.regional[''].nextText = 'Siguiente';
+  $.datepicker.regional[''].currentText = 'Hoy';
+  $.datepicker.regional[''].monthNames = [
+    'Enero',
+    'Febrero',
+    'Marzo',
+    'Abril',
+    'Mayo',
+    'Junio',
+    'Julio',
+    'Agosto',
+    'Septiembre',
+    'Octubre',
+    'Noviembre',
+    'Diciembre',
+  ];
+  $.datepicker.regional[''].monthNamesShort = [
+    'Ene',
+    'Feb',
+    'Mar',
+    'Abr',
+    'Mayo',
+    'Jun',
+    'Jul',
+    'Ago',
+    'Sep',
+    'Oct',
+    'Nov',
+    'Dic',
+  ];
+  $.datepicker.regional[''].dayNames = [
+    'Domingo',
+    'Lunes',
+    'Martes',
+    'Mi\u00E9rcoles',
+    'Jueves',
+    'Viernes',
+    'S\u00E1bado',
+  ];
+  $.datepicker.regional[''].dayNamesShort = [
+    'Dom',
+    'Lun',
+    'Mar',
+    'Mie',
+    'Jue',
+    'Vie',
+    'Sab',
+  ];
+  $.datepicker.regional[''].dayNamesMin = [
+    'Do',
+    'Lu',
+    'Ma',
+    'Mi',
+    'Ju',
+    'Vi',
+    'Sa',
+  ];
+  $.datepicker.regional[''].weekHeader = 'Sem';
+  $.datepicker.regional[''].showMonthAfterYear = true;
+  $.datepicker.regional[''].yearSuffix = 'ninguno';
+  $.extend($.datepicker._defaults, $.datepicker.regional['']);
+}
+
+if ($.timepicker) {
+  $.timepicker.regional[''].timeText = 'Tiempo';
+  $.timepicker.regional[''].hourText = 'Hora';
+  $.timepicker.regional[''].minuteText = 'Minuto';
+  $.timepicker.regional[''].secondText = 'Segundo';
+  $.extend($.timepicker._defaults, $.timepicker.regional['']);
+}
+
+function extendingValidatorMessages () {
+  $.extend($.validator.messages, {
+    required: 'Este\u0020campo\u0020es\u0020requerido',
+    remote: 'Corrige\u0020este\u0020campo',
+    email: 'Ingrese\u0020un\u0020correo\u0020electr\u00F3nico\u0020v\u00E1lido',
+    url: 'Ingrese\u0020una\u0020URL\u0020v\u00E1lida',
+    date: 'Ingrese\u0020una\u0020fecha\u0020v\u00E1lida',
+    dateISO: 'Ingrese\u0020una\u0020fecha\u0020\u0028\u0020ISO\u0020\u0029\u0020v\u00E1lida',
+    number: 'Ingrese\u0020un\u0020n\u00FAmero\u0020v\u00E1lido',
+    creditcard: 'Ingrese\u0020un\u0020n\u00FAmero\u0020de\u0020tarjeta\u0020de\u0020cr\u00E9dito\u0020valido',
+    digits: 'Ingrese\u0020solo\u0020d\u00EDgitos',
+    equalTo: 'Ingrese\u0020el\u0020mismo\u0020valor\u0020de\u0020nuevo',
+    maxlength: $.validator.format('Ingrese\u0020no\u0020m\u00E1s\u0020de\u0020\u007B0\u007D\u0020caracteres'),
+    minlength: $.validator.format('Ingrese\u0020al\u0020menos\u0020\u007B0\u007D\u0020caracteres'),
+    rangelength: $.validator.format('Ingrese\u0020un\u0020valor\u0020entre\u0020\u007B0\u007D\u0020y\u0020\u007B1\u007D\u0020caracteres\u0020de\u0020largo'),
+    range: $.validator.format('Ingrese\u0020un\u0020valor\u0020entre\u0020\u007B0\u007D\u0020y\u0020\u007B1\u007D'),
+    max: $.validator.format('Ingrese\u0020un\u0020valor\u0020menor\u0020o\u0020igual\u0020a\u0020\u007B0\u007D'),
+    min: $.validator.format('Ingrese\u0020un\u0020valor\u0020mayor\u0020o\u0020igual\u0020a\u0020\u007B0\u007D'),
+    validationFunctionForDateTime: $.validator.format('Ingrese\u0020una\u0020fecha\u0020u\u0020hora\u0020v\u00E1lida'),
+    validationFunctionForHex: $.validator.format('Ingrese\u0020una\u0020entrada\u0020HEX\u0020v\u00E1lida'),
+    validationFunctionForMd5: $.validator.format('Esta\u0020columna\u0020no\u0020puede\u0020contener\u0020un\u0020valor\u0020de\u002032\u0020caracteres'),
+    validationFunctionForAesDesEncrypt: $.validator.format('Estas\u0020funciones\u0020est\u00E1n\u0020pensadas\u0020para\u0020devolver\u0020un\u0020resultado\u0020binario\u003B\u0020para\u0020evitar\u0020resultados\u0020inconsistentes,\u0020debe\u0020almacenarlo\u0020en\u0020una\u0020columna\u0020BINARY,\u0020VARBINARY\u0020o\u0020BLOB.')
+  });
+}
+
+ConsoleEnterExecutes=false
+
+AJAX.scriptHandler
+  .add('vendor/jquery/jquery.min.js', 0)
+  .add('vendor/jquery/jquery-migrate.min.js', 0)
+  .add('vendor/sprintf.js', 1)
+  .add('ajax.js', 0)
+  .add('keyhandler.js', 1)
+  .add('vendor/jquery/jquery-ui.min.js', 0)
+  .add('name-conflict-fixes.js', 1)
+  .add('vendor/bootstrap/bootstrap.bundle.min.js', 1)
+  .add('vendor/js.cookie.js', 1)
+  .add('vendor/jquery/jquery.validate.min.js', 0)
+  .add('vendor/jquery/jquery-ui-timepicker-addon.js', 0)
+  .add('vendor/jquery/jquery.debounce-1.0.6.js', 0)
+  .add('menu_resizer.js', 1)
+  .add('cross_framing_protection.js', 0)
+  .add('messages.php', 0)
+  .add('config.js', 1)
+  .add('doclinks.js', 1)
+  .add('functions.js', 1)
+  .add('navigation.js', 1)
+  .add('indexes.js', 1)
+  .add('common.js', 1)
+  .add('page_settings.js', 1)
+  .add('vendor/jquery/jquery.uitablefilter.js', 0)
+  .add('table/change.js', 1)
+  .add('gis_data_editor.js', 1)
+  .add('multi_column_sort.js', 1)
+  .add('makegrid.js', 1)
+  .add('sql.js', 1)
+  .add('vendor/codemirror/lib/codemirror.js', 0)
+  .add('vendor/codemirror/mode/sql/sql.js', 0)
+  .add('vendor/codemirror/addon/runmode/runmode.js', 0)
+  .add('vendor/codemirror/addon/hint/show-hint.js', 0)
+  .add('vendor/codemirror/addon/hint/sql-hint.js', 0)
+  .add('vendor/codemirror/addon/lint/lint.js', 0)
+  .add('codemirror/addon/lint/sql-lint.js', 0)
+  .add('vendor/tracekit.js', 1)
+  .add('error_report.js', 1)
+  .add('drag_drop_import.js', 1)
+  .add('shortcuts_handler.js', 1)
+  .add('console.js', 1)
+;
+$(function() {
+        AJAX.fireOnload('vendor/sprintf.js');
+        AJAX.fireOnload('keyhandler.js');
+        AJAX.fireOnload('name-conflict-fixes.js');
+      AJAX.fireOnload('vendor/bootstrap/bootstrap.bundle.min.js');
+      AJAX.fireOnload('vendor/js.cookie.js');
+            AJAX.fireOnload('menu_resizer.js');
+          AJAX.fireOnload('config.js');
+      AJAX.fireOnload('doclinks.js');
+      AJAX.fireOnload('functions.js');
+      AJAX.fireOnload('navigation.js');
+      AJAX.fireOnload('indexes.js');
+      AJAX.fireOnload('common.js');
+      AJAX.fireOnload('page_settings.js');
+        AJAX.fireOnload('table/change.js');
+      AJAX.fireOnload('gis_data_editor.js');
+      AJAX.fireOnload('multi_column_sort.js');
+      AJAX.fireOnload('makegrid.js');
+      AJAX.fireOnload('sql.js');
+                    AJAX.fireOnload('vendor/tracekit.js');
+      AJAX.fireOnload('error_report.js');
+      AJAX.fireOnload('drag_drop_import.js');
+      AJAX.fireOnload('shortcuts_handler.js');
+      AJAX.fireOnload('console.js');
+  });
+// ]]>
+</script>
+
+  <noscript><style>html{display:block}</style></noscript>
+</head>
+<body>
+    <div id="pma_navigation" class="d-print-none" data-config-navigation-width="240">
+    <div id="pma_navigation_resizer"></div>
+    <div id="pma_navigation_collapser"></div>
+    <div id="pma_navigation_content">
+      <div id="pma_navigation_header">
+
+                  <div id="pmalogo">
+                          <a href="index.php">
+                                      <img id="imgpmalogo" src="./themes/pmahomme/img/logo_left.png" alt="phpMyAdmin">
+                                      </a>
+                      </div>
+        
+        <div id="navipanellinks">
+          <a href="index.php?route=/" title="Página de inicio"><img src="themes/dot.gif" title="Página de inicio" alt="Página de inicio" class="icon ic_b_home"></a>
+
+                      <a class="logout disableAjax" href="index.php?route=/logout" title="Datos de sesión vacíos"><img src="themes/dot.gif" title="Datos de sesión vacíos" alt="Datos de sesión vacíos" class="icon ic_s_loggoff"></a>
+          
+          <a href="./doc/html/index.html" title="Documentación de phpMyAdmin" target="_blank" rel="noopener noreferrer"><img src="themes/dot.gif" title="Documentación de phpMyAdmin" alt="Documentación de phpMyAdmin" class="icon ic_b_docs"></a>
+
+          <a href="./url.php?url=https%3A%2F%2Fmariadb.com%2Fkb%2Fen%2Fdocumentation%2F" title="Documentación de MariaDB" target="_blank" rel="noopener noreferrer"><img src="themes/dot.gif" title="Documentación de MariaDB" alt="Documentación de MariaDB" class="icon ic_b_sqlhelp"></a>
+
+          <a id="pma_navigation_settings_icon" href="#" title="Ajustes del panel de navegación"><img src="themes/dot.gif" title="Ajustes del panel de navegación" alt="Ajustes del panel de navegación" class="icon ic_s_cog"></a>
+
+          <a id="pma_navigation_reload" href="#" title="Recargar el panel de navegación"><img src="themes/dot.gif" title="Recargar el panel de navegación" alt="Recargar el panel de navegación" class="icon ic_s_reload"></a>
+        </div>
+
+        
+        <img src="themes/dot.gif" title="Cargando…" alt="Cargando…" style="visibility: hidden; display:none" class="icon ic_ajax_clock_small throbber">
+      </div>
+      <div id="pma_navigation_tree" class="list_container synced highlight autoexpand">
+
+  <div class="pma_quick_warp">
+    <div class="drop_list"><button title="Tablas recientes" class="drop_button btn">Reciente</button><ul id="pma_recent_list"><li class="warp_link">
+  <a href="index.php?route=/table/recent-favorite&db=peluqueria_caanina&table=mascotas">
+    `peluqueria_caanina`.`mascotas`
+  </a>
+</li>
+</ul></div>    <div class="drop_list"><button title="Tablas favoritas" class="drop_button btn">Favoritas</button><ul id="pma_favorite_list"><li class="warp_link">
+            No existen tablas favoritas.    </li>
+</ul></div>    <div class="clearfloat"></div>
+</div>
+
+
+<div class="clearfloat"></div>
+
+<ul>
+  
+  <!-- CONTROLS START -->
+<li id="navigation_controls_outer">
+    <div id="navigation_controls">
+        <a href="#" id="pma_navigation_collapse" title="Colapsar todos"><img src="themes/dot.gif" title="Colapsar todos" alt="Colapsar todos" class="icon ic_s_collapseall"></a>
+        <a href="#" id="pma_navigation_sync" title="Deshacer enlace en el panel principal"><img src="themes/dot.gif" title="Deshacer enlace en el panel principal" alt="Deshacer enlace en el panel principal" class="icon ic_s_link"></a>
+    </div>
+</li>
+<!-- CONTROLS ENDS -->
+
+</ul>
+
+
+
+<div id='pma_navigation_tree_content'>
+  <ul>
+      <li class="first new_database italics">
+    <div class="block">
+      <i class="first"></i>
+          </div>
+    
+          <div class="block second">
+                  <a href="index.php?route=/server/databases"><img src="themes/dot.gif" title="Nueva" alt="Nueva" class="icon ic_b_newdb"></a>
+              </div>
+
+              <a class="hover_show_full" href="index.php?route=/server/databases" title="Nueva">Nueva</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#">
+          <span class="hide paths_nav" data-apath="cm9vdA==.aW5mb3JtYXRpb25fc2NoZW1h" data-vpath="cm9vdA==.aW5mb3JtYXRpb25fc2NoZW1h" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expandir/Colapsar" alt="Expandir/Colapsar" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="index.php?route=/database/operations&db=information_schema"><img src="themes/dot.gif" title="Opciones de la base de datos" alt="Opciones de la base de datos" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="index.php?route=/database/structure&db=information_schema" title="Estructura">information_schema</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#">
+          <span class="hide paths_nav" data-apath="cm9vdA==.bXlzcWw=" data-vpath="cm9vdA==.bXlzcWw=" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expandir/Colapsar" alt="Expandir/Colapsar" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="index.php?route=/database/operations&db=mysql"><img src="themes/dot.gif" title="Opciones de la base de datos" alt="Opciones de la base de datos" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="index.php?route=/database/structure&db=mysql" title="Estructura">mysql</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#">
+          <span class="hide paths_nav" data-apath="cm9vdA==.cGVsdXF1ZXJpYV9jYWFuaW5h" data-vpath="cm9vdA==.cGVsdXF1ZXJpYV9jYWFuaW5h" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expandir/Colapsar" alt="Expandir/Colapsar" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="index.php?route=/database/operations&db=peluqueria_caanina"><img src="themes/dot.gif" title="Opciones de la base de datos" alt="Opciones de la base de datos" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="index.php?route=/database/structure&db=peluqueria_caanina" title="Estructura">peluqueria_caanina</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#">
+          <span class="hide paths_nav" data-apath="cm9vdA==.cGVyZm9ybWFuY2Vfc2NoZW1h" data-vpath="cm9vdA==.cGVyZm9ybWFuY2Vfc2NoZW1h" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expandir/Colapsar" alt="Expandir/Colapsar" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="index.php?route=/database/operations&db=performance_schema"><img src="themes/dot.gif" title="Opciones de la base de datos" alt="Opciones de la base de datos" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="index.php?route=/database/structure&db=performance_schema" title="Estructura">performance_schema</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="database">
+    <div class="block">
+      <i></i>
+              <b></b>
+        <a class="expander" href="#">
+          <span class="hide paths_nav" data-apath="cm9vdA==.cGhwbXlhZG1pbg==" data-vpath="cm9vdA==.cGhwbXlhZG1pbg==" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expandir/Colapsar" alt="Expandir/Colapsar" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="index.php?route=/database/operations&db=phpmyadmin"><img src="themes/dot.gif" title="Opciones de la base de datos" alt="Opciones de la base de datos" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="index.php?route=/database/structure&db=phpmyadmin" title="Estructura">phpmyadmin</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+  <li class="last database">
+    <div class="block">
+      <i></i>
+              
+        <a class="expander" href="#">
+          <span class="hide paths_nav" data-apath="cm9vdA==.dGVzdA==" data-vpath="cm9vdA==.dGVzdA==" data-pos="0"></span>
+                    <img src="themes/dot.gif" title="Expandir/Colapsar" alt="Expandir/Colapsar" class="icon ic_b_plus">
+        </a>
+          </div>
+    
+          <div class="block second">
+                  <a href="index.php?route=/database/operations&db=test"><img src="themes/dot.gif" title="Opciones de la base de datos" alt="Opciones de la base de datos" class="icon ic_s_db"></a>
+              </div>
+
+              <a class="hover_show_full" href="index.php?route=/database/structure&db=test" title="Estructura">test</a>
+          
+    
+
+    
+    <div class="clearfloat"></div>
+
+
+
+  </li>
+
+  </ul>
+</div>
+
+
+      </div>
+
+      <div id="pma_navi_settings_container">
+                  <div id="pma_navigation_settings"><div class="page_settings"><form method="post" action="index.php&#x3F;route&#x3D;&#x25;2Fsql&amp;db&#x3D;peluqueria_caanina&amp;table&#x3D;mascotas&amp;server&#x3D;1" class="config-form disableAjax">
+  <input type="hidden" name="tab_hash" value="">
+      <input type="hidden" name="check_page_refresh" id="check_page_refresh" value="">
+    <input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+  <input type="hidden" name="submit_save" value="Navi">
+
+  <ul class="nav nav-tabs" id="configFormDisplayTab" role="tablist">
+          <li class="nav-item" role="presentation">
+        <a class="nav-link active" id="Navi_panel-tab" href="#Navi_panel" data-bs-toggle="tab" role="tab" aria-controls="Navi_panel" aria-selected="true">Panel de navegación</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Navi_tree-tab" href="#Navi_tree" data-bs-toggle="tab" role="tab" aria-controls="Navi_tree" aria-selected="false">Árbol de navegación</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Navi_servers-tab" href="#Navi_servers" data-bs-toggle="tab" role="tab" aria-controls="Navi_servers" aria-selected="false">Servidores</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Navi_databases-tab" href="#Navi_databases" data-bs-toggle="tab" role="tab" aria-controls="Navi_databases" aria-selected="false">Bases de datos</a>
+      </li>
+          <li class="nav-item" role="presentation">
+        <a class="nav-link" id="Navi_tables-tab" href="#Navi_tables" data-bs-toggle="tab" role="tab" aria-controls="Navi_tables" aria-selected="false">Tablas</a>
+      </li>
+      </ul>
+  <div class="tab-content">
+          <div class="tab-pane fade show active" id="Navi_panel" role="tabpanel" aria-labelledby="Navi_panel-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Panel de navegación</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Cambiar la apariencia del panel de navegación.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Panel de navegación</legend>
+
+                            
+              <table class="table table-borderless">
+                <tr>
+  <th>
+    <label for="ShowDatabasesNavigationAsTree">Mostrar las bases de datos navegación como árbol</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_ShowDatabasesNavigationAsTree" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>En el panel de navegación, reemplaza el árbol de base de datos con un selector</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="ShowDatabasesNavigationAsTree" id="ShowDatabasesNavigationAsTree" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#ShowDatabasesNavigationAsTree" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationLinkWithMainPanel">Enlace al panel principal</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationLinkWithMainPanel" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Enlace con el panel principal resaltando la base de datos o tabla actual.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationLinkWithMainPanel" id="NavigationLinkWithMainPanel" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationLinkWithMainPanel" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationDisplayLogo">Mostrar el logo</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationDisplayLogo" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Mostrar el logo en el panel de navegación.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationDisplayLogo" id="NavigationDisplayLogo" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationDisplayLogo" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationLogoLink">URL para enlace del logo</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationLogoLink" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>URL a la que apuntará el logo en el panel de navegación.</small>
+      </th>
+
+  <td>
+          <input type="text" name="NavigationLogoLink" id="NavigationLogoLink" value="index.php" class="w-75">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationLogoLink" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationLogoLinkWindow">Logo destino del enlace</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationLogoLinkWindow" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Abrir la página enlazada en la ventana principal (<code>principal</code>) o en una nueva (<code>nueva</code>).</small>
+      </th>
+
+  <td>
+          <select name="NavigationLogoLinkWindow" id="NavigationLogoLinkWindow" class="w-75">
+                            <option value="main" selected>main</option>
+                            <option value="new">new</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationLogoLinkWindow" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreePointerEnable">Permitir destacar</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreePointerEnable" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Resaltar servidor bajo el cursor.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreePointerEnable" id="NavigationTreePointerEnable" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreePointerEnable" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="FirstLevelNavigationItems">Cantidad máxima de elementos en el primer nivel</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_FirstLevelNavigationItems" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>El número de elementos que pueden ser mostrados en cada página en el primer nivel del árbol de navegación.</small>
+      </th>
+
+  <td>
+          <input type="number" name="FirstLevelNavigationItems" id="FirstLevelNavigationItems" value="100" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#FirstLevelNavigationItems" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeDisplayItemFilterMinimum">Número mínimo de elementos para mostrar la caja de filtro</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeDisplayItemFilterMinimum" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Define el número mínimo de elementos (tablas, vistas, rutinas y eventos) para mostrar un cuadro de filtro.</small>
+      </th>
+
+  <td>
+          <input type="number" name="NavigationTreeDisplayItemFilterMinimum" id="NavigationTreeDisplayItemFilterMinimum" value="30" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDisplayItemFilterMinimum" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NumRecentTables">Tablas recientemente utilizadas</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NumRecentTables" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Número máximo de tablas recientemente utilizadas; 0 para desactivar.</small>
+      </th>
+
+  <td>
+          <input type="number" name="NumRecentTables" id="NumRecentTables" value="10" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NumRecentTables" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NumFavoriteTables">Tablas favoritas</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NumFavoriteTables" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Cantidad máxima de tablas favoritas; 0 para desactivar.</small>
+      </th>
+
+  <td>
+          <input type="number" name="NumFavoriteTables" id="NumFavoriteTables" value="10" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NumFavoriteTables" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationWidth">Anchura del panel de navegación</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationWidth" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Asignar 0 para ocular el panel de navegación.</small>
+      </th>
+
+  <td>
+          <input type="number" name="NavigationWidth" id="NavigationWidth" value="240" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationWidth" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+
+              </table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Navi_tree" role="tabpanel" aria-labelledby="Navi_tree-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Árbol de navegación</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Personalizar el árbol de navegación.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Árbol de navegación</legend>
+
+                            
+              <table class="table table-borderless">
+                <tr>
+  <th>
+    <label for="MaxNavigationItems">Cantidad máxima de elementos en una rama</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_MaxNavigationItems" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>El número de elementos que pueden ser mostrados en cada página del árbol de navegación.</small>
+      </th>
+
+  <td>
+          <input type="number" name="MaxNavigationItems" id="MaxNavigationItems" value="50" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#MaxNavigationItems" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeEnableGrouping">Agrupar elementos en el árbol</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeEnableGrouping" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Agrupar elementos en el árbol de navegación (determinado por el separador definido abajo en las pestañas superiores de Bases de datos y Tablas).</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeEnableGrouping" id="NavigationTreeEnableGrouping" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeEnableGrouping" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeEnableExpansion">Activar la expansión del árbol de navegación</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeEnableExpansion" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si tendrá la posibilidad de expandir el árbol en el panel de navegación.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeEnableExpansion" id="NavigationTreeEnableExpansion" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeEnableExpansion" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowTables">Mostrar tablas en árbol</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeShowTables" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si se muestran las tablas bajo base de datos en el árbol de navegación</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowTables" id="NavigationTreeShowTables" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowTables" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowViews">Mostrar vistas en árbol</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeShowViews" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si se muestran vistas bajo base de datos en el árbol de navegación</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowViews" id="NavigationTreeShowViews" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowViews" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowFunctions">Mostrar funciones en árbol</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeShowFunctions" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si se muestran las funciones bajo la base de datos en el árbol de navegación</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowFunctions" id="NavigationTreeShowFunctions" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowFunctions" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowProcedures">Mostrar procedimientos en árbol</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeShowProcedures" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si se muestran los procedimientos bajo la base de datos en el árbol de navegación</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowProcedures" id="NavigationTreeShowProcedures" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowProcedures" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeShowEvents">Mostrar eventos en árbol</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeShowEvents" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si se muestran eventos bajo la base de datos en el árbol de navegación</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeShowEvents" id="NavigationTreeShowEvents" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeShowEvents" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeAutoexpandSingleDb">Expandir la base de datos única</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeAutoexpandSingleDb" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si se debe desglosar automáticamente una base de datos individual en el árbol de navegación.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationTreeAutoexpandSingleDb" id="NavigationTreeAutoexpandSingleDb" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeAutoexpandSingleDb" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+
+              </table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Navi_servers" role="tabpanel" aria-labelledby="Navi_servers-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Servidores</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Opciones para visualizar los servidores.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Servidores</legend>
+
+                            
+              <table class="table table-borderless">
+                <tr>
+  <th>
+    <label for="NavigationDisplayServers">Mostrar la selección de servidores</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationDisplayServers" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Mostrar la elección de servidor en la parte superior del panel de navegación.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="NavigationDisplayServers" id="NavigationDisplayServers" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationDisplayServers" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="DisplayServersList">Mostrar los servidores en una lista</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_DisplayServersList" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Mostrar los servidores en una lista en lugar de una caja desplegable.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="DisplayServersList" id="DisplayServersList">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#DisplayServersList" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+
+              </table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Navi_databases" role="tabpanel" aria-labelledby="Navi_databases-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Bases de datos</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Opciones para visualizar las bases de datos.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Bases de datos</legend>
+
+                            
+              <table class="table table-borderless">
+                <tr>
+  <th>
+    <label for="NavigationTreeDisplayDbFilterMinimum">Número mínimo de bases de datos a mostrar en la ventana de filtro de bases de datos</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeDisplayDbFilterMinimum" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <input type="number" name="NavigationTreeDisplayDbFilterMinimum" id="NavigationTreeDisplayDbFilterMinimum" value="30" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDisplayDbFilterMinimum" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeDbSeparator">Separador de árbol de base de datos</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeDbSeparator" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Cadena que separa bases de datos en diferentes niveles de árbol.</small>
+      </th>
+
+  <td>
+                <input type="text" size="25" name="NavigationTreeDbSeparator" id="NavigationTreeDbSeparator" value="_" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDbSeparator" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+
+              </table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+          <div class="tab-pane fade" id="Navi_tables" role="tabpanel" aria-labelledby="Navi_tables-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Tablas</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Opciones para visualizar las tablas.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Tablas</legend>
+
+                            
+              <table class="table table-borderless">
+                <tr>
+  <th>
+    <label for="NavigationTreeDefaultTabTable">Destino para el icono de acceso rápido</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeDefaultTabTable" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <select name="NavigationTreeDefaultTabTable" id="NavigationTreeDefaultTabTable" class="w-75">
+                            <option value="structure" selected>Estructura</option>
+                            <option value="sql">SQL</option>
+                            <option value="search">Buscar</option>
+                            <option value="insert">Insertar</option>
+                            <option value="browse">Examinar</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDefaultTabTable" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeDefaultTabTable2">Objetivo para el segundo icono de acceso rápido</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeDefaultTabTable2" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <select name="NavigationTreeDefaultTabTable2" id="NavigationTreeDefaultTabTable2" class="w-75">
+                            <option value="" selected></option>
+                            <option value="structure">Estructura</option>
+                            <option value="sql">SQL</option>
+                            <option value="search">Buscar</option>
+                            <option value="insert">Insertar</option>
+                            <option value="browse">Examinar</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeDefaultTabTable2" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeTableSeparator">Separador de árbol de tablas</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeTableSeparator" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Cadena que separa tablas en diferentes niveles de árbol.</small>
+      </th>
+
+  <td>
+                <input type="text" size="25" name="NavigationTreeTableSeparator" id="NavigationTreeTableSeparator" value="__" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeTableSeparator" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="NavigationTreeTableLevel">Profundidad máxima del árbol de tablas</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_NavigationTreeTableLevel" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <input type="number" name="NavigationTreeTableLevel" id="NavigationTreeTableLevel" value="1" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#NavigationTreeTableLevel" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+
+              </table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+      </div>
+</form>
+
+<script type="text/javascript">
+  if (typeof configInlineParams === 'undefined' || !Array.isArray(configInlineParams)) {
+    configInlineParams = [];
+  }
+  configInlineParams.push(function () {
+    registerFieldValidator('FirstLevelNavigationItems', 'validatePositiveNumber', true);
+registerFieldValidator('NavigationTreeDisplayItemFilterMinimum', 'validatePositiveNumber', true);
+registerFieldValidator('NumRecentTables', 'validateNonNegativeNumber', true);
+registerFieldValidator('NumFavoriteTables', 'validateNonNegativeNumber', true);
+registerFieldValidator('NavigationWidth', 'validateNonNegativeNumber', true);
+registerFieldValidator('MaxNavigationItems', 'validatePositiveNumber', true);
+registerFieldValidator('NavigationTreeTableLevel', 'validatePositiveNumber', true);
+
+    $.extend(Messages, {
+      'error_nan_p': '\u00A1No\u0020es\u0020un\u0020n\u00FAmero\u0020positivo\u0021',
+      'error_nan_nneg': '\u00A1No\u0020es\u0020un\u0020n\u00FAmero\u0020no\u002Dnegativo\u0021',
+      'error_incorrect_port': '\u00A1No\u0020es\u0020un\u0020n\u00FAmero\u0020de\u0020puerto\u0020v\u00E1lido\u0021',
+      'error_invalid_value': '\u00A1Valor\u0020incorrecto\u0021',
+      'error_value_lte': '\u00A1El\u0020valor\u0020debe\u0020ser\u0020igual\u0020o\u0020menor\u0020que\u0020\u0025s\u0021',
+    });
+
+    $.extend(defaultValues, {
+      'ShowDatabasesNavigationAsTree': true,
+      'NavigationLinkWithMainPanel': true,
+      'NavigationDisplayLogo': true,
+      'NavigationLogoLink': 'index.php',
+      'NavigationLogoLinkWindow': ['main'],
+      'NavigationTreePointerEnable': true,
+      'FirstLevelNavigationItems': '100',
+      'NavigationTreeDisplayItemFilterMinimum': '30',
+      'NumRecentTables': '10',
+      'NumFavoriteTables': '10',
+      'NavigationWidth': '240',
+      'MaxNavigationItems': '50',
+      'NavigationTreeEnableGrouping': true,
+      'NavigationTreeEnableExpansion': true,
+      'NavigationTreeShowTables': true,
+      'NavigationTreeShowViews': true,
+      'NavigationTreeShowFunctions': true,
+      'NavigationTreeShowProcedures': true,
+      'NavigationTreeShowEvents': true,
+      'NavigationTreeAutoexpandSingleDb': true,
+      'NavigationDisplayServers': true,
+      'DisplayServersList': false,
+      'NavigationTreeDisplayDbFilterMinimum': '30',
+      'NavigationTreeDbSeparator': '_',
+      'NavigationTreeDefaultTabTable': ['structure'],
+      'NavigationTreeDefaultTabTable2': [''],
+      'NavigationTreeTableSeparator': '__',
+      'NavigationTreeTableLevel': '1'
+    });
+  });
+  if (typeof configScriptLoaded !== 'undefined' && configInlineParams) {
+    loadInlineConfig();
+  }
+</script>
+</div></div>
+              </div>
+    </div>
+
+          <div class="pma_drop_handler">
+        Suelte aquí los archivos      </div>
+      <div class="pma_sql_import_status">
+        <h2>
+          Carga SQL          ( <span class="pma_import_count">0</span> )
+          <span class="close">x</span>
+          <span class="minimize">-</span>
+        </h2>
+        <div></div>
+      </div>
+      </div>
+  <div class="modal fade" id="unhideNavItemModal" tabindex="-1" aria-labelledby="unhideNavItemModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="unhideNavItemModalLabel">Mostrar los elementos escondidos del árbol de navegación.</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="modal fade" id="createViewModal" tabindex="-1" aria-labelledby="createViewModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg" id="createViewModalDialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="createViewModalLabel">Crear vista</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="createViewModalGoButton">Continuar</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  
+  
+
+  
+      <noscript>
+      <div class="alert alert-danger" role="alert">
+  <img src="themes/dot.gif" title="" alt="" class="icon ic_s_error"> ¡Pasado este punto, debe tener Javascript activado!
+</div>
+
+    </noscript>
+  
+      <div id="floating_menubar" class="d-print-none"></div>
+<nav id="server-breadcrumb" aria-label="breadcrumb">
+  <ol class="breadcrumb breadcrumb-navbar">
+    <li class="breadcrumb-item">
+      <img src="themes/dot.gif" title="" alt="" class="icon ic_s_host">
+      <a href="index.php?route=/" data-raw-text="127.0.0.1" draggable="false">
+        Servidor:        127.0.0.1
+      </a>
+    </li>
+
+          <li class="breadcrumb-item">
+        <img src="themes/dot.gif" title="" alt="" class="icon ic_s_db">
+        <a href="index.php?route=/database/structure&db=peluqueria_caanina" data-raw-text="peluqueria_caanina" draggable="false">
+          Base de datos:          peluqueria_caanina
+        </a>
+      </li>
+
+              <li class="breadcrumb-item">
+          <img src="themes/dot.gif" title="" alt="" class="icon ic_s_tbl">
+          <a href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas" data-raw-text="mascotas" draggable="false">
+                                          Tabla:                                      mascotas
+          </a>
+        </li>
+
+                    </ol>
+</nav>
+<div id="topmenucontainer" class="menucontainer">
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Alternar navegación" aria-controls="navbarNav" aria-expanded="false">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul id="topmenu" class="navbar-nav">
+                  <li class="nav-item active">
+            <a class="nav-link text-nowrap" href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&pos=0">
+              <img src="themes/dot.gif" title="Examinar" alt="Examinar" class="icon ic_b_browse">&nbsp;Examinar
+                              <span class="visually-hidden">(actual)</span>
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/structure&db=peluqueria_caanina&table=mascotas">
+              <img src="themes/dot.gif" title="Estructura" alt="Estructura" class="icon ic_b_props">&nbsp;Estructura
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/sql&db=peluqueria_caanina&table=mascotas">
+              <img src="themes/dot.gif" title="SQL" alt="SQL" class="icon ic_b_sql">&nbsp;SQL
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/search&db=peluqueria_caanina&table=mascotas">
+              <img src="themes/dot.gif" title="Buscar" alt="Buscar" class="icon ic_b_search">&nbsp;Buscar
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/change&db=peluqueria_caanina&table=mascotas">
+              <img src="themes/dot.gif" title="Insertar" alt="Insertar" class="icon ic_b_insrow">&nbsp;Insertar
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/export&db=peluqueria_caanina&table=mascotas&single_table=true">
+              <img src="themes/dot.gif" title="Exportar" alt="Exportar" class="icon ic_b_tblexport">&nbsp;Exportar
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/import&db=peluqueria_caanina&table=mascotas">
+              <img src="themes/dot.gif" title="Importar" alt="Importar" class="icon ic_b_tblimport">&nbsp;Importar
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/server/privileges&db=peluqueria_caanina&table=mascotas&checkprivsdb=peluqueria_caanina&checkprivstable=mascotas&viewing_mode=table">
+              <img src="themes/dot.gif" title="Privilegios" alt="Privilegios" class="icon ic_s_rights">&nbsp;Privilegios
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/operations&db=peluqueria_caanina&table=mascotas">
+              <img src="themes/dot.gif" title="Operaciones" alt="Operaciones" class="icon ic_b_tblops">&nbsp;Operaciones
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/tracking&db=peluqueria_caanina&table=mascotas">
+              <img src="themes/dot.gif" title="Seguimiento" alt="Seguimiento" class="icon ic_eye">&nbsp;Seguimiento
+                          </a>
+          </li>
+                  <li class="nav-item">
+            <a class="nav-link text-nowrap" href="index.php?route=/table/triggers&db=peluqueria_caanina&table=mascotas">
+              <img src="themes/dot.gif" title="Disparadores" alt="Disparadores" class="icon ic_b_triggers">&nbsp;Disparadores
+                          </a>
+          </li>
+              </ul>
+    </div>
+  </nav>
+</div>
+
+    <span id="page_nav_icons" class="d-print-none">
+      <span id="lock_page_icon"></span>
+      <span id="page_settings_icon">
+        <img src="themes/dot.gif" title="Ajustes de página relacionada" alt="Ajustes de página relacionada" class="icon ic_s_cog">
+      </span>
+      <a id="goto_pagetop" href="#"><img src="themes/dot.gif" title="Pulse en la barra para deslizarse al tope de la página" alt="Pulse en la barra para deslizarse al tope de la página" class="icon ic_s_top"></a>
+    </span>
+  
+  <div id="pma_console_container" class="d-print-none">
+    <div id="pma_console">
+                <div class="toolbar collapsed">
+                    <div class="switch_button console_switch">
+            <img src="themes/dot.gif" title="Consola de consultas SQL" alt="Consola de consultas SQL" class="icon ic_console">
+            <span>Consola</span>
+        </div>
+                            <div class="button clear">
+            
+            <span>Limpiar</span>
+        </div>
+                            <div class="button history">
+            
+            <span>Historial</span>
+        </div>
+                            <div class="button options">
+            
+            <span>Opciones</span>
+        </div>
+                            <div class="button bookmarks">
+            
+            <span>Favoritos</span>
+        </div>
+                            <div class="button debug hide">
+            
+            <span>Depuración SQL</span>
+        </div>
+            </div>
+                <div class="content">
+            <div class="console_message_container">
+                <div class="message welcome">
+                    <span id="instructions-0">
+                        Presione Ctrl+Enter para ejecutar la consulta                    </span>
+                    <span class="hide" id="instructions-1">
+                        Presione Enter para ejecutar la consulta                    </span>
+                </div>
+                                                            <div class="message history collapsed hide select"
+                            targetdb="peluqueria_caanina" targettable="mascotas">
+                            <div class="action_content">
+                    <span class="action collapse">
+            Colapsar
+                    </span>
+                            <span class="action expand">
+            Expandir
+                    </span>
+                            <span class="action requery">
+            Reconsultar
+                    </span>
+                            <span class="action edit">
+            Editar
+                    </span>
+                            <span class="action explain">
+            Explicar
+                    </span>
+                            <span class="action profiling">
+            Perfilando
+                    </span>
+                            <span class="action bookmark">
+            Agregar a favoritos
+                    </span>
+                            <span class="text failed">
+            Falló la consulta
+                    </span>
+                            <span class="text targetdb">
+            Base de datos
+                            : <span>peluqueria_caanina</span>
+                    </span>
+                            <span class="text query_time">
+            Fecha y hora la consulta
+                            : <span>durante la sesión actual</span>
+                    </span>
+            </div>
+                            <span class="query">SELECT * FROM `mascotas`</span>
+                        </div>
+                                            <div class="message history collapsed hide select"
+                            targetdb="peluqueria_caanina" targettable="mascotas">
+                            <div class="action_content">
+                    <span class="action collapse">
+            Colapsar
+                    </span>
+                            <span class="action expand">
+            Expandir
+                    </span>
+                            <span class="action requery">
+            Reconsultar
+                    </span>
+                            <span class="action edit">
+            Editar
+                    </span>
+                            <span class="action explain">
+            Explicar
+                    </span>
+                            <span class="action profiling">
+            Perfilando
+                    </span>
+                            <span class="action bookmark">
+            Agregar a favoritos
+                    </span>
+                            <span class="text failed">
+            Falló la consulta
+                    </span>
+                            <span class="text targetdb">
+            Base de datos
+                            : <span>peluqueria_caanina</span>
+                    </span>
+                            <span class="text query_time">
+            Fecha y hora la consulta
+                            : <span>durante la sesión actual</span>
+                    </span>
+            </div>
+                            <span class="query">SELECT * FROM `mascotas`</span>
+                        </div>
+                                                </div><!-- console_message_container -->
+            <div class="query_input">
+                <span class="console_query_input"></span>
+            </div>
+        </div><!-- message end -->
+                <div class="mid_layer"></div>
+                <div class="card" id="debug_console">
+            <div class="toolbar ">
+                    <div class="button order order_asc">
+            
+            <span>ascendente</span>
+        </div>
+                            <div class="button order order_desc">
+            
+            <span>descendente</span>
+        </div>
+                            <div class="text">
+            
+            <span>Orden:</span>
+        </div>
+                            <div class="switch_button">
+            
+            <span>Depuración SQL</span>
+        </div>
+                            <div class="button order_by sort_count">
+            
+            <span>Cantidad</span>
+        </div>
+                            <div class="button order_by sort_exec">
+            
+            <span>Orden de ejecución</span>
+        </div>
+                            <div class="button order_by sort_time">
+            
+            <span>Tiempo necesario</span>
+        </div>
+                            <div class="text">
+            
+            <span>Ordenar por:</span>
+        </div>
+                            <div class="button group_queries">
+            
+            <span>Consultas grupales</span>
+        </div>
+                            <div class="button ungroup_queries">
+            
+            <span>Desagrupar las consultas</span>
+        </div>
+            </div>
+            <div class="content debug">
+                <div class="message welcome"></div>
+                <div class="debugLog"></div>
+            </div> <!-- Content -->
+            <div class="templates">
+                <div class="debug_query action_content">
+                    <span class="action collapse">
+            Colapsar
+                    </span>
+                            <span class="action expand">
+            Expandir
+                    </span>
+                            <span class="action dbg_show_trace">
+            Mostrar rastro
+                    </span>
+                            <span class="action dbg_hide_trace">
+            Ocultar rastro
+                    </span>
+                            <span class="text count hide">
+            Cantidad
+                            : <span></span>
+                    </span>
+                            <span class="text time">
+            Tiempo necesario
+                            : <span></span>
+                    </span>
+            </div>
+            </div> <!-- Template -->
+        </div> <!-- Debug SQL card -->
+                    <div class="card" id="pma_bookmarks">
+                <div class="toolbar ">
+                    <div class="switch_button">
+            
+            <span>Favoritos</span>
+        </div>
+                            <div class="button refresh">
+            
+            <span>Actualizar</span>
+        </div>
+                            <div class="button add">
+            
+            <span>Agregar</span>
+        </div>
+            </div>
+                <div class="content bookmark">
+                    <div class="message welcome">
+    <span>Ningún favorito</span>
+</div>
+
+                </div>
+                <div class="mid_layer"></div>
+                <div class="card add">
+                    <div class="toolbar ">
+                    <div class="switch_button">
+            
+            <span>Agregar favorito</span>
+        </div>
+            </div>
+                    <div class="content add_bookmark">
+                        <div class="options">
+                            <label>
+                                Etiqueta: <input type="text" name="label">
+                            </label>
+                            <label>
+                                Base de datos de destino: <input type="text" name="targetdb">
+                            </label>
+                            <label>
+                                <input type="checkbox" name="shared">Compartir favorito                            </label>
+                            <button class="btn btn-primary" type="submit" name="submit">OK</button>
+                        </div> <!-- options -->
+                        <div class="query_input">
+                            <span class="bookmark_add_input"></span>
+                        </div>
+                    </div>
+                </div> <!-- Add bookmark card -->
+            </div> <!-- Bookmarks card -->
+                        <div class="card" id="pma_console_options">
+            <div class="toolbar ">
+                    <div class="switch_button">
+            
+            <span>Opciones</span>
+        </div>
+                            <div class="button default">
+            
+            <span>Definir predeterminado</span>
+        </div>
+            </div>
+            <div class="content">
+                <label>
+                    <input type="checkbox" name="always_expand">Siempre expandir mensajes de consultas                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="start_history">Mostrar histórico de consultas al iniciar                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="current_query">Mostrar consulta de navegación actual                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="enter_executes">
+                        Ejecute consultas en Enter e inserte una nueva línea con Shift+Enter. Para que esto sea permanente, consulte la configuración.                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="dark_theme">Cambiar al tema oscuro                </label>
+                <br>
+            </div>
+        </div> <!-- Options card -->
+        <div class="templates">
+                        <div class="query_actions">
+                    <span class="action collapse">
+            Colapsar
+                    </span>
+                            <span class="action expand">
+            Expandir
+                    </span>
+                            <span class="action requery">
+            Reconsultar
+                    </span>
+                            <span class="action edit">
+            Editar
+                    </span>
+                            <span class="action explain">
+            Explicar
+                    </span>
+                            <span class="action profiling">
+            Perfilando
+                    </span>
+                            <span class="action bookmark">
+            Agregar a favoritos
+                    </span>
+                            <span class="text failed">
+            Falló la consulta
+                    </span>
+                            <span class="text targetdb">
+            Base de datos
+                            : <span></span>
+                    </span>
+                            <span class="text query_time">
+            Fecha y hora la consulta
+                            : <span></span>
+                    </span>
+            </div>
+        </div>
+    </div> <!-- #console end -->
+</div> <!-- #console_container end -->
+
+
+  <div id="page_content">
+    
+
+    <a class="hide" id="update_recent_tables" href="index.php?route=/recent-table&ajax_request=1&recent_table=1"></a><div class="modal fade" id="previewSqlModal" tabindex="-1" aria-labelledby="previewSqlModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="previewSqlModalLabel">Cargando</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <div class="modal fade" id="enumEditorModal" tabindex="-1" aria-labelledby="enumEditorModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="enumEditorModalLabel">Editor de ENUM/SET</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="enumEditorGoButton" data-bs-dismiss="modal">Continuar</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <div class="modal fade" id="createViewModal" tabindex="-1" aria-labelledby="createViewModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg" id="createViewModalDialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="createViewModalLabel">Crear vista</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="createViewModalGoButton">Continuar</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="page_settings_modal"><div class="page_settings"><form method="post" action="index.php&#x3F;route&#x3D;&#x25;2Fsql&amp;db&#x3D;peluqueria_caanina&amp;table&#x3D;mascotas&amp;server&#x3D;1" class="config-form disableAjax">
+  <input type="hidden" name="tab_hash" value="">
+      <input type="hidden" name="check_page_refresh" id="check_page_refresh" value="">
+    <input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+  <input type="hidden" name="submit_save" value="Browse">
+
+  <ul class="nav nav-tabs" id="configFormDisplayTab" role="tablist">
+          <li class="nav-item" role="presentation">
+        <a class="nav-link active" id="Browse-tab" href="#Browse" data-bs-toggle="tab" role="tab" aria-controls="Browse" aria-selected="true">Modalidad de navegación</a>
+      </li>
+      </ul>
+  <div class="tab-content">
+          <div class="tab-pane fade show active" id="Browse" role="tabpanel" aria-labelledby="Browse-tab">
+        <div class="card border-top-0">
+          <div class="card-body">
+            <h5 class="card-title visually-hidden">Modalidad de navegación</h5>
+                          <h6 class="card-subtitle mb-2 text-muted">Cambiar las opciones de la modalidad de visualización.</h6>
+            
+            <fieldset class="optbox">
+              <legend>Modalidad de navegación</legend>
+
+                            
+              <table class="table table-borderless">
+                <tr>
+  <th>
+    <label for="TableNavigationLinksMode">Barra de navegación mediante tablas</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_TableNavigationLinksMode" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Use solamente íconos, solamente texto o ambos.</small>
+      </th>
+
+  <td>
+          <select name="TableNavigationLinksMode" id="TableNavigationLinksMode" class="w-75">
+                            <option value="icons" selected>Íconos</option>
+                            <option value="text">Texto</option>
+                            <option value="both">Ambos</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#TableNavigationLinksMode" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="ActionLinksMode">Cómo mostrar varios enlaces de acciones</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_ActionLinksMode" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Use solamente íconos, solamente texto o ambos.</small>
+      </th>
+
+  <td>
+          <select name="ActionLinksMode" id="ActionLinksMode" class="w-75">
+                            <option value="icons">Íconos</option>
+                            <option value="text">Texto</option>
+                            <option value="both" selected>Ambos</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#ActionLinksMode" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="ShowAll">Permitir que se muestren todas las filas</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_ShowAll" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si el usuario puede ver un botón "mostrar todos (los registros)" o no.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="ShowAll" id="ShowAll">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#ShowAll" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="MaxRows">Máximo número de filas a mostrar</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_MaxRows" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Número de filas mostradas cuando se visualiza un juego de resultados. Si el juego de resultados contiene más filas, aparecerán enlaces "Anterior" y "Siguiente".</small>
+      </th>
+
+  <td>
+          <select name="MaxRows" id="MaxRows" class="w-75">
+                            <option value="25" selected>25</option>
+                            <option value="50">50</option>
+                            <option value="100">100</option>
+                            <option value="250">250</option>
+                            <option value="500">500</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#MaxRows" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="Order">Orden de despliegue predeterminado</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_Order" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small><kbd>SMART</kbd> - es decir: orden descendente para columnas de tipo TIME, DATE, DATETIME y TIMESTAMP, ascendente en los demás casos.</small>
+      </th>
+
+  <td>
+          <select name="Order" id="Order" class="w-75">
+                            <option value="ASC">ASC</option>
+                            <option value="DESC">DESC</option>
+                            <option value="SMART" selected>SMART</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#Order" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="BrowsePointerEnable">Resaltar puntero</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_BrowsePointerEnable" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Resaltar las filas señaladas por el cursor del ratón.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="BrowsePointerEnable" id="BrowsePointerEnable" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#BrowsePointerEnable" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="BrowseMarkerEnable">Marcador de fila</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_BrowseMarkerEnable" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Resaltar las filas seleccionadas.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="BrowseMarkerEnable" id="BrowseMarkerEnable" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#BrowseMarkerEnable" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="GridEditing">Edición de grilla: disparador de acción</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_GridEditing" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <select name="GridEditing" id="GridEditing" class="w-75">
+                            <option value="click">Pulsado simple</option>
+                            <option value="double-click" selected>Pulsado doble</option>
+                            <option value="disabled">Deshabilitado</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#GridEditing" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="SaveCellsAtOnce">Edición de grilla: guardar todas las celdas editadas simultáneamente</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_SaveCellsAtOnce" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="SaveCellsAtOnce" id="SaveCellsAtOnce">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#SaveCellsAtOnce" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="RepeatCells">Repetir cabeceras</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_RepeatCells" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Repetir cabecera cada X celdas, <kbd>0</kbd> desactiva esta funcionalidad.</small>
+      </th>
+
+  <td>
+          <input type="number" name="RepeatCells" id="RepeatCells" value="100" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#RepeatCells" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="LimitChars">Límite de caracteres de la columna</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_LimitChars" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Cantidad máxima de caracteres a mostrar en un campo no-numérico en vista de navegación.</small>
+      </th>
+
+  <td>
+          <input type="number" name="LimitChars" id="LimitChars" value="50" class="">
+    
+    
+    
+          <a class="restore-default hide" href="#LimitChars" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="RowActionLinks">Donde mostrar los enlaces de filas de tabla</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_RowActionLinks" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Estos son los enlaces para Editar, Copiar y Borrar.</small>
+      </th>
+
+  <td>
+          <select name="RowActionLinks" id="RowActionLinks" class="w-75">
+                            <option value="none">Ninguno</option>
+                            <option value="left" selected>Izquierda</option>
+                            <option value="right">Derecha</option>
+                            <option value="both">Ambos</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#RowActionLinks" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="RowActionLinksWithoutUnique">Mostrar enlaces de fila de todas maneras</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_RowActionLinksWithoutUnique" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Si se muestran enlaces de fila, incluso en ausencia de una clave única.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="RowActionLinksWithoutUnique" id="RowActionLinksWithoutUnique">
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#RowActionLinksWithoutUnique" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="TablePrimaryKeyOrder">Ordenación predeterminada por clave primaria</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_TablePrimaryKeyOrder" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Ordenación predeterminada para tablas con una clave primaria.</small>
+      </th>
+
+  <td>
+          <select name="TablePrimaryKeyOrder" id="TablePrimaryKeyOrder" class="w-75">
+                            <option value="NONE" selected>Ninguna</option>
+                            <option value="ASC">Ascendente</option>
+                            <option value="DESC">Descendente</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#TablePrimaryKeyOrder" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="RememberSorting">Recordar ordenamiento de la tabla</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_RememberSorting" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Al explorar tablas, se recordará el ordenamiento de cada tabla.</small>
+      </th>
+
+  <td>
+          <span class="checkbox">
+        <input type="checkbox" name="RememberSorting" id="RememberSorting" checked>
+      </span>
+    
+    
+    
+          <a class="restore-default hide" href="#RememberSorting" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+<tr>
+  <th>
+    <label for="RelationalDisplay">Mostrar columna de relación</label>
+
+          <span class="doc">
+        <a href="./doc/html/config.html#cfg_RelationalDisplay" target="documentation"><img src="themes/dot.gif" title="Documentación" alt="Documentación" class="icon ic_b_help"></a>
+      </span>
+    
+    
+          <small>Opciones de visualización</small>
+      </th>
+
+  <td>
+          <select name="RelationalDisplay" id="RelationalDisplay" class="w-75">
+                            <option value="K" selected>llave</option>
+                            <option value="D">Mostrar tabla de columnas</option>
+              </select>
+    
+    
+    
+          <a class="restore-default hide" href="#RelationalDisplay" title="Restaurar valor predeterminado"><img src="themes/dot.gif" title="Restaurar valor predeterminado" alt="Restaurar valor predeterminado" class="icon ic_s_reload"></a>
+    
+          </td>
+
+  </tr>
+
+              </table>
+            </fieldset>
+          </div>
+
+                  </div>
+      </div>
+      </div>
+</form>
+
+<script type="text/javascript">
+  if (typeof configInlineParams === 'undefined' || !Array.isArray(configInlineParams)) {
+    configInlineParams = [];
+  }
+  configInlineParams.push(function () {
+    registerFieldValidator('MaxRows', 'validatePositiveNumber', true);
+registerFieldValidator('RepeatCells', 'validateNonNegativeNumber', true);
+registerFieldValidator('LimitChars', 'validatePositiveNumber', true);
+
+    $.extend(Messages, {
+      'error_nan_p': '\u00A1No\u0020es\u0020un\u0020n\u00FAmero\u0020positivo\u0021',
+      'error_nan_nneg': '\u00A1No\u0020es\u0020un\u0020n\u00FAmero\u0020no\u002Dnegativo\u0021',
+      'error_incorrect_port': '\u00A1No\u0020es\u0020un\u0020n\u00FAmero\u0020de\u0020puerto\u0020v\u00E1lido\u0021',
+      'error_invalid_value': '\u00A1Valor\u0020incorrecto\u0021',
+      'error_value_lte': '\u00A1El\u0020valor\u0020debe\u0020ser\u0020igual\u0020o\u0020menor\u0020que\u0020\u0025s\u0021',
+    });
+
+    $.extend(defaultValues, {
+      'TableNavigationLinksMode': ['icons'],
+      'ActionLinksMode': ['both'],
+      'ShowAll': false,
+      'MaxRows': ['25'],
+      'Order': ['SMART'],
+      'BrowsePointerEnable': true,
+      'BrowseMarkerEnable': true,
+      'GridEditing': ['double-click'],
+      'SaveCellsAtOnce': false,
+      'RepeatCells': '100',
+      'LimitChars': '50',
+      'RowActionLinks': ['left'],
+      'RowActionLinksWithoutUnique': false,
+      'TablePrimaryKeyOrder': ['NONE'],
+      'RememberSorting': true,
+      'RelationalDisplay': ['K']
+    });
+  });
+  if (typeof configScriptLoaded !== 'undefined' && configInlineParams) {
+    loadInlineConfig();
+  }
+</script>
+</div></div><div class="sqlqueryresults ajax">
+    
+    
+    
+    
+    
+<div class="result_query">
+<div class="alert alert-success" role="alert">
+  <img src="themes/dot.gif" title="" alt="" class="icon ic_s_success"> Mostrando filas 0 -  4 (total de 5, La consulta tardó 0,0004 segundos.)
+</div>
+<div class="sqlOuter"><code class="sql"><pre>
+SELECT * FROM `mascotas`
+</pre></code></div><div class="tools d-print-none"><form action="index.php?route=/sql" method="post"><input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e"><input type="hidden" name="sql_query" value="SELECT * FROM `mascotas`"><input type="hidden" name="profiling_form" value="1"><input type="checkbox" name="profiling" id="profilingCheckbox" class="autosubmit"> <label for="profilingCheckbox">Perfilando</label></form> [&nbsp;<a href="#" class="inline_edit_sql">Editar en línea</a>&nbsp;] [&nbsp;<a href="index.php" data-post="route=/table/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&show_query=1">Editar</a>&nbsp;] [&nbsp;<a href="index.php" data-post="route=/import&db=peluqueria_caanina&table=mascotas&sql_query=EXPLAIN+SELECT+%2A+FROM+%60mascotas%60">Explicar SQL</a>&nbsp;] [&nbsp;<a href="index.php" data-post="route=/import&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&show_query=1&show_as_php=1">Crear código PHP</a>&nbsp;] [&nbsp;<a href="index.php" data-post="route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&show_query=1&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&show_query=1">Actualizar</a>&nbsp;]</div></div>
+
+      <table class="navigation d-print-none">
+      <tr>
+        <td class="navigation_separator"></td>
+
+        
+        
+        
+
+        
+                  <td>
+            <form action="index.php?route=/sql" method="post">
+              <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="server" value="1"><input type="hidden" name="sql_query" value="SELECT * FROM `mascotas`"><input type="hidden" name="is_browse_distinct" value=""><input type="hidden" name="goto" value=""><input type="hidden" name="session_max_rows" value="all"><input type="hidden" name="pos" value="0"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+              <input type="checkbox" name="navig" id="showAll_315861668" class="showAllRows" value="all">
+              <label for="showAll_315861668">Mostrar todo</label>
+            </form>
+          </td>
+          <td><div class="navigation_separator">|</div></td>
+        
+        <td>
+          <div class="save_edited hide">
+            <input class="btn btn-link" type="submit" value="Guardar datos editados">
+            <div class="navigation_separator">|</div>
+          </div>
+        </td>
+        <td>
+          <div class="restore_column hide">
+            <input class="btn btn-link" type="submit" value="Restaurar orden de las columnas">
+            <div class="navigation_separator">|</div>
+          </div>
+        </td>
+        <td class="navigation_goto">
+          <form action="index.php?route=/sql" method="post" class="maxRowsForm">
+            <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="server" value="1"><input type="hidden" name="sql_query" value="SELECT * FROM `mascotas`"><input type="hidden" name="is_browse_distinct" value=""><input type="hidden" name="goto" value=""><input type="hidden" name="pos" value="0"><input type="hidden" name="unlim_num_rows" value="5"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+
+            <label for="sessionMaxRowsSelect">Número de filas:</label>
+            <select class="autosubmit" name="session_max_rows" id="sessionMaxRowsSelect">
+                                            <option value="25" selected>25</option>
+                              <option value="50">50</option>
+                              <option value="100">100</option>
+                              <option value="250">250</option>
+                              <option value="500">500</option>
+                          </select>
+          </form>
+        </td>
+        <td class="navigation_separator"></td>
+        <td class="largescreenonly">
+          <span>Filtrar filas:</span>
+          <input type="text" class="filter_rows" placeholder="Buscar en esta tabla" data-for="315861668">
+        </td>
+        <td class="largescreenonly">
+                      <form action="index.php?route=/sql" method="post" class="d-print-none">
+              <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="server" value="1"><input type="hidden" name="sort_by_key" value="1"><input type="hidden" name="session_max_rows" value="25"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+              Ordenar según la clave:              <select name="sql_query" class="autosubmit">
+                                  <option value="SELECT * FROM `mascotas`   ORDER BY `id` ASC">PRIMARY (ASC)</option>
+                                  <option value="SELECT * FROM `mascotas`   ORDER BY `id` DESC">PRIMARY (DESC)</option>
+                                  <option value="SELECT * FROM `mascotas`  " selected>Ninguna</option>
+                              </select>
+            </form>
+                  </td>
+        <td class="navigation_separator"></td>
+      </tr>
+    </table>
+  
+
+<input class="save_cells_at_once" type="hidden" value="">
+<div class="common_hidden_inputs">
+  <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+</div>
+
+          <input class="table_create_time" type="hidden" value="2026-04-12 18:19:21">
+  
+  <form method="post" action="index.php?route=/sql" name="displayOptionsForm" class="ajax d-print-none">
+    <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="sql_query" value="SELECT * FROM `mascotas`"><input type="hidden" name="goto" value=""><input type="hidden" name="display_options_form" value="1"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+
+        <div class="mb-3">
+      <button class="btn btn-sm btn-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#extraOptions" aria-expanded="false" aria-controls="extraOptions">
+        Opciones extra      </button>
+    </div>
+    <div class="collapse mb-3" id="extraOptions">
+    
+      <fieldset class="pma-fieldset">
+        <div class="formelement">
+          <div>
+            <input type="radio" name="pftext" id="partialFulltextRadioP315861668" value="P" checked>
+            <label for="partialFulltextRadioP315861668">Textos parciales</label>
+          </div>
+          <div>
+            <input type="radio" name="pftext" id="partialFulltextRadioF315861668" value="F">
+            <label for="partialFulltextRadioF315861668">Textos completos</label>
+          </div>
+        </div>
+
+                  <div class="formelement">
+            <div>
+              <input type="radio" name="relational_display" id="relationalDisplayRadioK315861668" value="K" checked>
+              <label for="relationalDisplayRadioK315861668">Clave relacional</label>
+            </div>
+            <div>
+              <input type="radio" name="relational_display" id="relationalDisplayRadioD315861668" value="D">
+              <label for="relationalDisplayRadioD315861668">Mostrar columna para las relaciones</label>
+            </div>
+          </div>
+        
+        <div class="formelement">
+          <input type="checkbox" name="display_binary" id="display_binary_315861668" checked>
+          <label for="display_binary_315861668">Mostrar contenido binario</label>
+
+          <input type="checkbox" name="display_blob" id="display_blob_315861668">
+          <label for="display_blob_315861668">Mostrar contenido BLOB</label>
+        </div>
+
+                <div class="formelement">
+          <input type="checkbox" name="hide_transformation" id="hide_transformation_315861668">
+          <label for="hide_transformation_315861668">Ocultar transformación del navegador</label>
+        </div>
+
+        <div class="formelement">
+                      <div>
+              <input type="radio" name="geoOption" id="geoOptionRadioGeom315861668" value="GEOM" checked>
+              <label for="geoOptionRadioGeom315861668">Geometría</label>
+            </div>
+                    <div>
+            <input type="radio" name="geoOption" id="geoOptionRadioWkt315861668" value="WKT">
+            <label for="geoOptionRadioWkt315861668">Texto muy conocido</label>
+          </div>
+          <div>
+            <input type="radio" name="geoOption" id="geoOptionRadioWkb315861668" value="WKB">
+            <label for="geoOptionRadioWkb315861668">Binario muy conocido</label>
+          </div>
+        </div>
+        <div class="clearfloat"></div>
+      </fieldset>
+
+      <fieldset class="pma-fieldset tblFooters">
+        <input class="btn btn-primary" type="submit" value="Continuar">
+      </fieldset>
+        </div>
+      </form>
+
+  <form method="post" name="resultsForm" id="resultsForm_315861668" class="ajax">
+    <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+    <input type="hidden" name="goto" value="index.php?route=/sql">
+
+  <div class="table-responsive-md">
+    <table class="table table-striped table-hover table-sm table_results data ajax w-auto" data-uniqueId="315861668">
+
+      <thead><tr>
+<th class="column_action position-sticky d-print-none" colspan="4"><a href="index.php" data-post="route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=&full_text_button=1&pftext=F"><img class="fulltext" src="./themes/pmahomme/img/s_fulltext.png" alt="Textos completos" title="Textos completos"></a></th>
+        <th class="draggable position-sticky text-end column_heading marker pointer" data-column="id">
+          <a href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60id%60+ASC&sql_signature=9eee3c754f2f8b22c249ae60ba0fb77746a7deee0f6955bd9613d60c0c7798e5&session_max_rows=25&is_browse_distinct=0" class="sortlink">id<input type="hidden" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60id%60+ASC&sql_signature=9eee3c754f2f8b22c249ae60ba0fb77746a7deee0f6955bd9613d60c0c7798e5&session_max_rows=25&is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&sql_signature=9b8ca8a6be040de3580d3c210c4b5432509b0fcee2da51f456fc81349356932a&session_max_rows=25&is_browse_distinct=0&discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60id%60+ASC&sql_signature=9eee3c754f2f8b22c249ae60ba0fb77746a7deee0f6955bd9613d60c0c7798e5&session_max_rows=25&is_browse_distinct=0">
+        
+  </th>
+  <th class="draggable position-sticky column_heading marker pointer" data-column="nombre_perro">
+          <a href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60nombre_perro%60+ASC&sql_signature=581ac216195d8fbcab8aa0d5b4922bb430ba8e3d1a09a0188f82c0b0eafbbbcf&session_max_rows=25&is_browse_distinct=0" class="sortlink">nombre_perro<input type="hidden" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60nombre_perro%60+ASC&sql_signature=581ac216195d8fbcab8aa0d5b4922bb430ba8e3d1a09a0188f82c0b0eafbbbcf&session_max_rows=25&is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&sql_signature=9b8ca8a6be040de3580d3c210c4b5432509b0fcee2da51f456fc81349356932a&session_max_rows=25&is_browse_distinct=0&discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60nombre_perro%60+ASC&sql_signature=581ac216195d8fbcab8aa0d5b4922bb430ba8e3d1a09a0188f82c0b0eafbbbcf&session_max_rows=25&is_browse_distinct=0">
+        
+  </th>
+  <th class="draggable position-sticky column_heading marker pointer" data-column="raza">
+          <a href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60raza%60+ASC&sql_signature=96bd08014f5c8c1733c7853d3e8c284a2fc57080ab4d39b94de21f5575aaa7de&session_max_rows=25&is_browse_distinct=0" class="sortlink">raza<input type="hidden" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60raza%60+ASC&sql_signature=96bd08014f5c8c1733c7853d3e8c284a2fc57080ab4d39b94de21f5575aaa7de&session_max_rows=25&is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&sql_signature=9b8ca8a6be040de3580d3c210c4b5432509b0fcee2da51f456fc81349356932a&session_max_rows=25&is_browse_distinct=0&discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60raza%60+ASC&sql_signature=96bd08014f5c8c1733c7853d3e8c284a2fc57080ab4d39b94de21f5575aaa7de&session_max_rows=25&is_browse_distinct=0">
+        
+  </th>
+  <th class="draggable position-sticky column_heading marker pointer" data-column="dueño">
+          <a href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60due%C3%B1o%60+ASC&sql_signature=c293899e7e52b8ef68207fc85e3cb2d056f96704f1026c08646727f8f7148da9&session_max_rows=25&is_browse_distinct=0" class="sortlink">dueño<input type="hidden" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60due%C3%B1o%60+ASC&sql_signature=c293899e7e52b8ef68207fc85e3cb2d056f96704f1026c08646727f8f7148da9&session_max_rows=25&is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&sql_signature=9b8ca8a6be040de3580d3c210c4b5432509b0fcee2da51f456fc81349356932a&session_max_rows=25&is_browse_distinct=0&discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60due%C3%B1o%60+ASC&sql_signature=c293899e7e52b8ef68207fc85e3cb2d056f96704f1026c08646727f8f7148da9&session_max_rows=25&is_browse_distinct=0">
+        
+  </th>
+  <th class="draggable position-sticky column_heading marker pointer" data-column="telefono">
+          <a href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60telefono%60+ASC&sql_signature=e431021ac7a9c761b9b666465ed7bd2535ccf3e2d918ceaedbc58ca9b9c8330b&session_max_rows=25&is_browse_distinct=0" class="sortlink">telefono<input type="hidden" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60telefono%60+ASC&sql_signature=e431021ac7a9c761b9b666465ed7bd2535ccf3e2d918ceaedbc58ca9b9c8330b&session_max_rows=25&is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&sql_signature=9b8ca8a6be040de3580d3c210c4b5432509b0fcee2da51f456fc81349356932a&session_max_rows=25&is_browse_distinct=0&discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60telefono%60+ASC&sql_signature=e431021ac7a9c761b9b666465ed7bd2535ccf3e2d918ceaedbc58ca9b9c8330b&session_max_rows=25&is_browse_distinct=0">
+        
+  </th>
+  <th class="draggable position-sticky column_heading marker pointer" data-column="fecha_turno">
+          <a href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60fecha_turno%60+DESC&sql_signature=a73d750dd29fadc6de1b2d54d6948e7c34863f33892e2c1f5d09eba6a771a5a0&session_max_rows=25&is_browse_distinct=0" class="sortlink">fecha_turno<input type="hidden" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60fecha_turno%60+DESC&sql_signature=a73d750dd29fadc6de1b2d54d6948e7c34863f33892e2c1f5d09eba6a771a5a0&session_max_rows=25&is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&sql_signature=9b8ca8a6be040de3580d3c210c4b5432509b0fcee2da51f456fc81349356932a&session_max_rows=25&is_browse_distinct=0&discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60fecha_turno%60+DESC&sql_signature=a73d750dd29fadc6de1b2d54d6948e7c34863f33892e2c1f5d09eba6a771a5a0&session_max_rows=25&is_browse_distinct=0">
+        
+  </th>
+  <th class="draggable position-sticky column_heading marker pointer" data-column="hora_turno">
+          <a href="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60hora_turno%60+DESC&sql_signature=c3ca7f674aba7573e310b8dde42073c3425704a9473b2a0610c9a90dee760a38&session_max_rows=25&is_browse_distinct=0" class="sortlink">hora_turno<input type="hidden" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60hora_turno%60+DESC&sql_signature=c3ca7f674aba7573e310b8dde42073c3425704a9473b2a0610c9a90dee760a38&session_max_rows=25&is_browse_distinct=0"></a><input type="hidden" name="url-remove-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&sql_signature=9b8ca8a6be040de3580d3c210c4b5432509b0fcee2da51f456fc81349356932a&session_max_rows=25&is_browse_distinct=0&discard_remembered_sort=1">
+<input type="hidden" name="url-add-order" value="index.php?route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60++%0AORDER+BY+%60mascotas%60.%60hora_turno%60+DESC&sql_signature=c3ca7f674aba7573e310b8dde42073c3425704a9473b2a0610c9a90dee760a38&session_max_rows=25&is_browse_distinct=0">
+        
+  </th>
+
+      
+<td class="d-print-none" colspan="4"></td>
+
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>      <td class="text-center d-print-none">
+      <input type="checkbox" class="multi_checkbox checkall" id="id_rows_to_delete0_left" name="rows_to_delete[0]" value="`mascotas`.`id` = 1">
+      <input type="hidden" class="condition_array" value="{&quot;`mascotas`.`id`&quot;:&quot;= 1&quot;}">
+    </td>
+  
+      <td class="text-center d-print-none edit_row_anchor">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+1&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=update"><span class="text-nowrap"><img src="themes/dot.gif" title="Editar" alt="Editar" class="icon ic_b_edit">&nbsp;Editar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 1">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+1&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=insert"><span class="text-nowrap"><img src="themes/dot.gif" title="Copiar" alt="Copiar" class="icon ic_b_insrow">&nbsp;Copiar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 1">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=DELETE+FROM+%60mascotas%60+WHERE+%60mascotas%60.%60id%60+%3D+1&message_to_show=La+fila+se+ha+borrado.&goto=index.php%3Froute%3D%2Fsql%26db%3Dpeluqueria_caanina%26table%3Dmascotas%26sql_query%3DSELECT%2B%252A%2BFROM%2B%2560mascotas%2560%26message_to_show%3DLa%2Bfila%2Bse%2Bha%2Bborrado.%26goto%3Dindex.php%253Froute%253D%252Ftable%252Fsql" class="delete_row requireConfirm"><span class="text-nowrap"><img src="themes/dot.gif" title="Borrar" alt="Borrar" class="icon ic_b_drop">&nbsp;Borrar</span></a>
+                  <div class="hide">DELETE FROM mascotas WHERE `mascotas`.`id` = 1</div>
+              </span>
+    </td>
+  <td data-decimals="0" data-type="int" class="text-end data grid_edit click2 not_null text-nowrap">1</td>
+<td data-decimals="0" data-type="string" data-originallength="4" class="data grid_edit click2 text pre_wrap">Koda</td>
+<td data-decimals="0" data-type="string" data-originallength="8" class="data grid_edit click2 text pre_wrap">Shih tzu</td>
+<td data-decimals="0" data-type="string" data-originallength="6" class="data grid_edit click2 text pre_wrap">Carlos</td>
+<td data-decimals="0" data-type="string" data-originallength="10" class="data grid_edit click2 text pre_wrap">3145678291</td>
+<td data-decimals="0" data-type="date" data-originallength="10" class="data grid_edit click2 datefield text-nowrap">2026-04-29</td>
+<td data-decimals="0" data-type="time" data-originallength="8" class="data grid_edit click2 timefield text-nowrap">17:30:00</td>
+</tr>
+<tr>      <td class="text-center d-print-none">
+      <input type="checkbox" class="multi_checkbox checkall" id="id_rows_to_delete1_left" name="rows_to_delete[1]" value="`mascotas`.`id` = 2">
+      <input type="hidden" class="condition_array" value="{&quot;`mascotas`.`id`&quot;:&quot;= 2&quot;}">
+    </td>
+  
+      <td class="text-center d-print-none edit_row_anchor">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+2&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=update"><span class="text-nowrap"><img src="themes/dot.gif" title="Editar" alt="Editar" class="icon ic_b_edit">&nbsp;Editar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 2">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+2&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=insert"><span class="text-nowrap"><img src="themes/dot.gif" title="Copiar" alt="Copiar" class="icon ic_b_insrow">&nbsp;Copiar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 2">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=DELETE+FROM+%60mascotas%60+WHERE+%60mascotas%60.%60id%60+%3D+2&message_to_show=La+fila+se+ha+borrado.&goto=index.php%3Froute%3D%2Fsql%26db%3Dpeluqueria_caanina%26table%3Dmascotas%26sql_query%3DSELECT%2B%252A%2BFROM%2B%2560mascotas%2560%26message_to_show%3DLa%2Bfila%2Bse%2Bha%2Bborrado.%26goto%3Dindex.php%253Froute%253D%252Ftable%252Fsql" class="delete_row requireConfirm"><span class="text-nowrap"><img src="themes/dot.gif" title="Borrar" alt="Borrar" class="icon ic_b_drop">&nbsp;Borrar</span></a>
+                  <div class="hide">DELETE FROM mascotas WHERE `mascotas`.`id` = 2</div>
+              </span>
+    </td>
+  <td data-decimals="0" data-type="int" class="text-end data grid_edit click2 not_null text-nowrap">2</td>
+<td data-decimals="0" data-type="string" data-originallength="4" class="data grid_edit click2 text pre_wrap">Bold</td>
+<td data-decimals="0" data-type="string" data-originallength="7" class="data grid_edit click2 text pre_wrap">Dalmata</td>
+<td data-decimals="0" data-type="string" data-originallength="7" class="data grid_edit click2 text pre_wrap">Gabriel</td>
+<td data-decimals="0"
+    data-type="string"
+        class="data grid_edit click2 text null">
+    <em>NULL</em>
+</td>
+<td data-decimals="0"
+    data-type="date"
+        class="data grid_edit click2 datefield null">
+    <em>NULL</em>
+</td>
+<td data-decimals="0"
+    data-type="time"
+        class="data grid_edit click2 timefield null">
+    <em>NULL</em>
+</td>
+</tr>
+<tr>      <td class="text-center d-print-none">
+      <input type="checkbox" class="multi_checkbox checkall" id="id_rows_to_delete2_left" name="rows_to_delete[2]" value="`mascotas`.`id` = 3">
+      <input type="hidden" class="condition_array" value="{&quot;`mascotas`.`id`&quot;:&quot;= 3&quot;}">
+    </td>
+  
+      <td class="text-center d-print-none edit_row_anchor">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+3&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=update"><span class="text-nowrap"><img src="themes/dot.gif" title="Editar" alt="Editar" class="icon ic_b_edit">&nbsp;Editar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 3">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+3&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=insert"><span class="text-nowrap"><img src="themes/dot.gif" title="Copiar" alt="Copiar" class="icon ic_b_insrow">&nbsp;Copiar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 3">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=DELETE+FROM+%60mascotas%60+WHERE+%60mascotas%60.%60id%60+%3D+3&message_to_show=La+fila+se+ha+borrado.&goto=index.php%3Froute%3D%2Fsql%26db%3Dpeluqueria_caanina%26table%3Dmascotas%26sql_query%3DSELECT%2B%252A%2BFROM%2B%2560mascotas%2560%26message_to_show%3DLa%2Bfila%2Bse%2Bha%2Bborrado.%26goto%3Dindex.php%253Froute%253D%252Ftable%252Fsql" class="delete_row requireConfirm"><span class="text-nowrap"><img src="themes/dot.gif" title="Borrar" alt="Borrar" class="icon ic_b_drop">&nbsp;Borrar</span></a>
+                  <div class="hide">DELETE FROM mascotas WHERE `mascotas`.`id` = 3</div>
+              </span>
+    </td>
+  <td data-decimals="0" data-type="int" class="text-end data grid_edit click2 not_null text-nowrap">3</td>
+<td data-decimals="0" data-type="string" data-originallength="3" class="data grid_edit click2 text pre_wrap">Max</td>
+<td data-decimals="0" data-type="string" data-originallength="13" class="data grid_edit click2 text pre_wrap">Pastor Aleman</td>
+<td data-decimals="0" data-type="string" data-originallength="6" class="data grid_edit click2 text pre_wrap">Daniel</td>
+<td data-decimals="0"
+    data-type="string"
+        class="data grid_edit click2 text null">
+    <em>NULL</em>
+</td>
+<td data-decimals="0"
+    data-type="date"
+        class="data grid_edit click2 datefield null">
+    <em>NULL</em>
+</td>
+<td data-decimals="0"
+    data-type="time"
+        class="data grid_edit click2 timefield null">
+    <em>NULL</em>
+</td>
+</tr>
+<tr>      <td class="text-center d-print-none">
+      <input type="checkbox" class="multi_checkbox checkall" id="id_rows_to_delete3_left" name="rows_to_delete[3]" value="`mascotas`.`id` = 4">
+      <input type="hidden" class="condition_array" value="{&quot;`mascotas`.`id`&quot;:&quot;= 4&quot;}">
+    </td>
+  
+      <td class="text-center d-print-none edit_row_anchor">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+4&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=update"><span class="text-nowrap"><img src="themes/dot.gif" title="Editar" alt="Editar" class="icon ic_b_edit">&nbsp;Editar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 4">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+4&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=insert"><span class="text-nowrap"><img src="themes/dot.gif" title="Copiar" alt="Copiar" class="icon ic_b_insrow">&nbsp;Copiar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 4">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=DELETE+FROM+%60mascotas%60+WHERE+%60mascotas%60.%60id%60+%3D+4&message_to_show=La+fila+se+ha+borrado.&goto=index.php%3Froute%3D%2Fsql%26db%3Dpeluqueria_caanina%26table%3Dmascotas%26sql_query%3DSELECT%2B%252A%2BFROM%2B%2560mascotas%2560%26message_to_show%3DLa%2Bfila%2Bse%2Bha%2Bborrado.%26goto%3Dindex.php%253Froute%253D%252Ftable%252Fsql" class="delete_row requireConfirm"><span class="text-nowrap"><img src="themes/dot.gif" title="Borrar" alt="Borrar" class="icon ic_b_drop">&nbsp;Borrar</span></a>
+                  <div class="hide">DELETE FROM mascotas WHERE `mascotas`.`id` = 4</div>
+              </span>
+    </td>
+  <td data-decimals="0" data-type="int" class="text-end data grid_edit click2 not_null text-nowrap">4</td>
+<td data-decimals="0" data-type="string" data-originallength="6" class="data grid_edit click2 text pre_wrap">Magnus</td>
+<td data-decimals="0" data-type="string" data-originallength="3" class="data grid_edit click2 text pre_wrap">Pug</td>
+<td data-decimals="0" data-type="string" data-originallength="6" class="data grid_edit click2 text pre_wrap">Camilo</td>
+<td data-decimals="0" data-type="string" data-originallength="10" class="data grid_edit click2 text pre_wrap">3223420271</td>
+<td data-decimals="0" data-type="date" data-originallength="10" class="data grid_edit click2 datefield text-nowrap">2026-04-22</td>
+<td data-decimals="0" data-type="time" data-originallength="8" class="data grid_edit click2 timefield text-nowrap">10:00:00</td>
+</tr>
+<tr>      <td class="text-center d-print-none">
+      <input type="checkbox" class="multi_checkbox checkall" id="id_rows_to_delete4_left" name="rows_to_delete[4]" value="`mascotas`.`id` = 5">
+      <input type="hidden" class="condition_array" value="{&quot;`mascotas`.`id`&quot;:&quot;= 5&quot;}">
+    </td>
+  
+      <td class="text-center d-print-none edit_row_anchor">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+5&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=update"><span class="text-nowrap"><img src="themes/dot.gif" title="Editar" alt="Editar" class="icon ic_b_edit">&nbsp;Editar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 5">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/table/change&db=peluqueria_caanina&table=mascotas&where_clause=%60mascotas%60.%60id%60+%3D+5&clause_is_unique=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&goto=index.php%3Froute%3D%2Fsql&default_action=insert"><span class="text-nowrap"><img src="themes/dot.gif" title="Copiar" alt="Copiar" class="icon ic_b_insrow">&nbsp;Copiar</span></a>
+                  <input type="hidden" class="where_clause" value="`mascotas`.`id` = 5">
+              </span>
+    </td>
+  
+      <td class="text-center d-print-none">
+      <span class="text-nowrap">
+        <a href="index.php" data-post="route=/sql&db=peluqueria_caanina&table=mascotas&sql_query=DELETE+FROM+%60mascotas%60+WHERE+%60mascotas%60.%60id%60+%3D+5&message_to_show=La+fila+se+ha+borrado.&goto=index.php%3Froute%3D%2Fsql%26db%3Dpeluqueria_caanina%26table%3Dmascotas%26sql_query%3DSELECT%2B%252A%2BFROM%2B%2560mascotas%2560%26message_to_show%3DLa%2Bfila%2Bse%2Bha%2Bborrado.%26goto%3Dindex.php%253Froute%253D%252Ftable%252Fsql" class="delete_row requireConfirm"><span class="text-nowrap"><img src="themes/dot.gif" title="Borrar" alt="Borrar" class="icon ic_b_drop">&nbsp;Borrar</span></a>
+                  <div class="hide">DELETE FROM mascotas WHERE `mascotas`.`id` = 5</div>
+              </span>
+    </td>
+  <td data-decimals="0" data-type="int" class="text-end data grid_edit click2 not_null text-nowrap">5</td>
+<td data-decimals="0" data-type="string" data-originallength="3" class="data grid_edit click2 text pre_wrap">Max</td>
+<td data-decimals="0" data-type="string" data-originallength="7" class="data grid_edit click2 text pre_wrap">Pitbull</td>
+<td data-decimals="0" data-type="string" data-originallength="5" class="data grid_edit click2 text pre_wrap">Karol</td>
+<td data-decimals="0" data-type="string" data-originallength="10" class="data grid_edit click2 text pre_wrap">3243438182</td>
+<td data-decimals="0" data-type="date" data-originallength="10" class="data grid_edit click2 datefield text-nowrap">2026-04-26</td>
+<td data-decimals="0" data-type="time" data-originallength="8" class="data grid_edit click2 timefield text-nowrap">07:00:00</td>
+</tr>
+
+      </tbody>
+    </table>
+  </div>
+
+    <div class="d-print-none">
+      <img class="selectallarrow" src="./themes/pmahomme/img/arrow_ltr.png" width="38" height="22" alt="Para los elementos que están marcados:">
+      <input type="checkbox" id="resultsForm_315861668_checkall" class="checkall_box" title="Seleccionar todo">
+      <label for="resultsForm_315861668_checkall">Seleccionar todo</label>
+      <em class="with-selected">Para los elementos que están marcados:</em>
+
+      <button class="btn btn-link mult_submit" type="submit" name="submit_mult" value="edit" title="Editar">
+        <span class="text-nowrap"><img src="themes/dot.gif" title="Editar" alt="Editar" class="icon ic_b_edit">&nbsp;Editar</span>
+      </button>
+
+      <button class="btn btn-link mult_submit" type="submit" name="submit_mult" value="copy" title="Copiar">
+        <span class="text-nowrap"><img src="themes/dot.gif" title="Copiar" alt="Copiar" class="icon ic_b_insrow">&nbsp;Copiar</span>
+      </button>
+
+      <button class="btn btn-link mult_submit" type="submit" name="submit_mult" value="delete" title="Borrar">
+        <span class="text-nowrap"><img src="themes/dot.gif" title="Borrar" alt="Borrar" class="icon ic_b_drop">&nbsp;Borrar</span>
+      </button>
+
+              <button class="btn btn-link mult_submit" type="submit" name="submit_mult" value="export" title="Exportar">
+          <span class="text-nowrap"><img src="themes/dot.gif" title="Exportar" alt="Exportar" class="icon ic_b_tblexport">&nbsp;Exportar</span>
+        </button>
+          </div>
+
+    <input type="hidden" name="clause_is_unique" value="1">
+    <input type="hidden" name="sql_query" value="SELECT * FROM `mascotas`">
+  </form>
+
+      <table class="navigation d-print-none">
+      <tr>
+        <td class="navigation_separator"></td>
+
+        
+        
+        
+
+        
+                  <td>
+            <form action="index.php?route=/sql" method="post">
+              <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="server" value="1"><input type="hidden" name="sql_query" value="SELECT * FROM `mascotas`"><input type="hidden" name="is_browse_distinct" value=""><input type="hidden" name="goto" value=""><input type="hidden" name="session_max_rows" value="all"><input type="hidden" name="pos" value="0"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+              <input type="checkbox" name="navig" id="showAll_315861668" class="showAllRows" value="all">
+              <label for="showAll_315861668">Mostrar todo</label>
+            </form>
+          </td>
+          <td><div class="navigation_separator">|</div></td>
+        
+        <td>
+          <div class="save_edited hide">
+            <input class="btn btn-link" type="submit" value="Guardar datos editados">
+            <div class="navigation_separator">|</div>
+          </div>
+        </td>
+        <td>
+          <div class="restore_column hide">
+            <input class="btn btn-link" type="submit" value="Restaurar orden de las columnas">
+            <div class="navigation_separator">|</div>
+          </div>
+        </td>
+        <td class="navigation_goto">
+          <form action="index.php?route=/sql" method="post" class="maxRowsForm">
+            <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="server" value="1"><input type="hidden" name="sql_query" value="SELECT * FROM `mascotas`"><input type="hidden" name="is_browse_distinct" value=""><input type="hidden" name="goto" value=""><input type="hidden" name="pos" value="0"><input type="hidden" name="unlim_num_rows" value="5"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+
+            <label for="sessionMaxRowsSelect">Número de filas:</label>
+            <select class="autosubmit" name="session_max_rows" id="sessionMaxRowsSelect">
+                                            <option value="25" selected>25</option>
+                              <option value="50">50</option>
+                              <option value="100">100</option>
+                              <option value="250">250</option>
+                              <option value="500">500</option>
+                          </select>
+          </form>
+        </td>
+        <td class="navigation_separator"></td>
+        <td class="largescreenonly">
+          <span>Filtrar filas:</span>
+          <input type="text" class="filter_rows" placeholder="Buscar en esta tabla" data-for="315861668">
+        </td>
+        <td class="largescreenonly">
+                      <form action="index.php?route=/sql" method="post" class="d-print-none">
+              <input type="hidden" name="db" value="peluqueria_caanina"><input type="hidden" name="table" value="mascotas"><input type="hidden" name="server" value="1"><input type="hidden" name="sort_by_key" value="1"><input type="hidden" name="session_max_rows" value="25"><input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+              Ordenar según la clave:              <select name="sql_query" class="autosubmit">
+                                  <option value="SELECT * FROM `mascotas`   ORDER BY `id` ASC">PRIMARY (ASC)</option>
+                                  <option value="SELECT * FROM `mascotas`   ORDER BY `id` DESC">PRIMARY (DESC)</option>
+                                  <option value="SELECT * FROM `mascotas`  " selected>Ninguna</option>
+                              </select>
+            </form>
+                  </td>
+        <td class="navigation_separator"></td>
+      </tr>
+    </table>
+  
+
+  <fieldset class="pma-fieldset d-print-none">
+    <legend>Operaciones sobre los resultados de la consulta</legend>
+
+          <button type="button" class="btn btn-link jsPrintButton"><span class="text-nowrap"><img src="themes/dot.gif" title="Imprimir" alt="Imprimir" class="icon ic_b_print">&nbsp;Imprimir</span></button>
+
+      <a href="#" id="copyToClipBoard" class="btn"><span class="text-nowrap"><img src="themes/dot.gif" title="Copiar al portapapeles" alt="Copiar al portapapeles" class="icon ic_b_insrow">&nbsp;Copiar al portapapeles</span></a>
+    
+                  <a href="index.php" data-post="route=/table/export&db=peluqueria_caanina&table=mascotas&printview=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&single_table=true&unlim_num_rows=5" class="btn"><span class="text-nowrap"><img src="themes/dot.gif" title="Exportar" alt="Exportar" class="icon ic_b_tblexport">&nbsp;Exportar</span></a>
+
+        <a href="index.php" data-post="route=/table/chart&db=peluqueria_caanina&table=mascotas&printview=1&sql_query=SELECT+%2A+FROM+%60mascotas%60&single_table=true&unlim_num_rows=5" class="btn"><span class="text-nowrap"><img src="themes/dot.gif" title="Mostrar gráfico" alt="Mostrar gráfico" class="icon ic_b_chart">&nbsp;Mostrar gráfico</span></a>
+
+              
+      <span>
+        <a href="index.php?route=/view/create" data-post="route=/view/create&db=peluqueria_caanina&table=mascotas&sql_query=SELECT+%2A+FROM+%60mascotas%60&printview=1" class="btn create_view ajax"><span class="text-nowrap"><img src="themes/dot.gif" title="Crear vista" alt="Crear vista" class="icon ic_b_view_add">&nbsp;Crear vista</span></a>
+      </span>
+      </fieldset>
+<div class="modal fade" id="createViewModal" tabindex="-1" aria-labelledby="createViewModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg" id="createViewModalDialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="createViewModalLabel">Crear vista</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="createViewModalGoButton">Continuar</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <form action="index.php?route=/sql" method="post" class="bookmarkQueryForm d-print-none"
+    onsubmit="return ! Functions.emptyCheckTheField(this, 'bkm_fields[bkm_label]');">
+    <input type="hidden" name="token" value="7362577168403a6b2a5574574950594e">
+    <input type="hidden" name="db" value="peluqueria_caanina">
+    <input type="hidden" name="goto" value="index.php?route=/sql&amp;db=peluqueria_caanina&amp;table=mascotas&amp;sql_query=SELECT+%2A+FROM+%60mascotas%60&amp;id_bookmark=1">
+    <input type="hidden" name="bkm_fields[bkm_database]" value="peluqueria_caanina">
+    <input type="hidden" name="bkm_fields[bkm_user]" value="root">
+    <input type="hidden" name="bkm_fields[bkm_sql_query]" value="SELECT * FROM `mascotas`">
+    <fieldset class="pma-fieldset">
+        <legend>
+            <span class="text-nowrap"><img src="themes/dot.gif" title="Guardar esta consulta en favoritos" alt="Guardar esta consulta en favoritos" class="icon ic_b_bookmark">&nbsp;Guardar esta consulta en favoritos</span>
+        </legend>
+        <div class="formelement">
+            <label>
+                Etiqueta:                <input type="text" name="bkm_fields[bkm_label]" value="">
+            </label>
+        </div>
+        <div class="formelement">
+            <label>
+                <input type="checkbox" name="bkm_all_users" value="true">
+                Permitir que todo usuario pueda acceder a este favorito            </label>
+        </div>
+        <div class="clearfloat"></div>
+    </fieldset>
+    <fieldset class="pma-fieldset tblFooters">
+        <input type="hidden" name="store_bkm" value="1">
+        <input class="btn btn-secondary" type="submit" value="Guardar esta consulta en favoritos">
+    </fieldset>
+</form>
+
+</div>
+  </div>
+      <div id="selflink" class="d-print-none">
+      <a href="index.php?route=%2Fsql&amp;db=peluqueria_caanina&amp;table=mascotas&amp;server=1" title="Abrir nueva ventana de phpMyAdmin" target="_blank" rel="noopener noreferrer">
+                  <img src="themes/dot.gif" title="Abrir nueva ventana de phpMyAdmin" alt="Abrir nueva ventana de phpMyAdmin" class="icon ic_window-new">
+              </a>
+    </div>
+  
+  <div class="clearfloat d-print-none" id="pma_errors">
+    
+  </div>
+
+  
+<script data-cfasync="false" type="text/javascript">
+// <![CDATA[
+var debugSQLInfo = 'null';
+
+// ]]>
+</script>
+
+
+  
+  
+  </body>
+</html>
